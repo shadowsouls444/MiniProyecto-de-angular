@@ -1,0 +1,39 @@
+<header>
+
+    <div class="logo">
+        <img src="assets/logo.png" alt="Logo">
+    </div>
+
+    <div class="button-menu">
+        <button (click)="cambiarMenu()">☰</button>
+    </div>
+
+    <nav class="nav-desktop">
+        <ul>
+            <li><a routerLink="/section" href="#">Nosotros</a></li>
+            <li><a href="#">Soporte</a></li>
+            <li><a href="#">Preguntas frecuentes</a></li>
+        </ul>
+    </nav>
+
+    <div class="botones botones-desktop">
+        <button class="btn-login">Iniciar sesion</button>
+        <button class="btn-sign">Registrarse</button>
+    </div>
+
+</header>
+
+@if (menu){
+<nav class="nav-mobile">
+    <ul>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Soporte</a></li>
+        <li><a href="#">Preguntas frecuentes</a></li>
+    </ul>
+
+    <div class="botones botones-mobile">
+        <button class="btn-login">Iniciar sesion</button>
+        <button class="btn-sign">Registrarse</button>
+    </div>
+</nav>
+}
